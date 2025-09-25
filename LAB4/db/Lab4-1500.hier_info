@@ -1,0 +1,117 @@
+|Lab4-1500b
+S0 <= Lab4-1500:inst.SUM
+A0 => Lab4-1500:inst.A
+B0 => Lab4-1500:inst.B
+C_IN0 => Lab4-1500:inst.C_IN0
+s1 <= Lab4-1500:inst2.SUM
+A1 => Lab4-1500:inst2.A
+B1 => Lab4-1500:inst2.B
+S2 <= Lab4-1500:inst3.SUM
+A2 => Lab4-1500:inst3.A
+B2 => Lab4-1500:inst3.B
+S3 <= Lab4-1500:inst4.SUM
+A3 => Lab4-1500:inst4.A
+B3 => Lab4-1500:inst4.B
+S4 <= Lab4-1500:inst5.SUM
+A4 => Lab4-1500:inst5.A
+B4 => Lab4-1500:inst5.B
+S5 <= Lab4-1500:inst6.SUM
+A5 => Lab4-1500:inst6.A
+B5 => Lab4-1500:inst6.B
+S6 <= Lab4-1500:inst7.SUM
+A6 => Lab4-1500:inst7.A
+B6 => Lab4-1500:inst7.B
+S7 <= Lab4-1500:inst8.SUM
+A7 => Lab4-1500:inst8.A
+B7 => Lab4-1500:inst8.B
+OUT <= Lab4-1500:inst8.C_OUT
+
+
+|Lab4-1500b|Lab4-1500:inst
+SUM <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+A => inst4.IN0
+A => inst.IN0
+B => inst4.IN1
+B => inst.IN1
+C_IN0 => inst3.IN1
+C_IN0 => inst1.IN1
+C_OUT <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Lab4-1500b|Lab4-1500:inst2
+SUM <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+A => inst4.IN0
+A => inst.IN0
+B => inst4.IN1
+B => inst.IN1
+C_IN0 => inst3.IN1
+C_IN0 => inst1.IN1
+C_OUT <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Lab4-1500b|Lab4-1500:inst3
+SUM <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+A => inst4.IN0
+A => inst.IN0
+B => inst4.IN1
+B => inst.IN1
+C_IN0 => inst3.IN1
+C_IN0 => inst1.IN1
+C_OUT <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Lab4-1500b|Lab4-1500:inst4
+SUM <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+A => inst4.IN0
+A => inst.IN0
+B => inst4.IN1
+B => inst.IN1
+C_IN0 => inst3.IN1
+C_IN0 => inst1.IN1
+C_OUT <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Lab4-1500b|Lab4-1500:inst5
+SUM <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+A => inst4.IN0
+A => inst.IN0
+B => inst4.IN1
+B => inst.IN1
+C_IN0 => inst3.IN1
+C_IN0 => inst1.IN1
+C_OUT <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Lab4-1500b|Lab4-1500:inst6
+SUM <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+A => inst4.IN0
+A => inst.IN0
+B => inst4.IN1
+B => inst.IN1
+C_IN0 => inst3.IN1
+C_IN0 => inst1.IN1
+C_OUT <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Lab4-1500b|Lab4-1500:inst7
+SUM <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+A => inst4.IN0
+A => inst.IN0
+B => inst4.IN1
+B => inst.IN1
+C_IN0 => inst3.IN1
+C_IN0 => inst1.IN1
+C_OUT <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Lab4-1500b|Lab4-1500:inst8
+SUM <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+A => inst4.IN0
+A => inst.IN0
+B => inst4.IN1
+B => inst.IN1
+C_IN0 => inst3.IN1
+C_IN0 => inst1.IN1
+C_OUT <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+
+
